@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kashkoi.github.io/legendz-experiences/sitemap.xml
